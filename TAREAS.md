@@ -20,19 +20,19 @@
 | T05 | web/integrantes | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #5](https://github.com/260110238-hash/proyecto--1b/pull/5) |
 | T06 | java/problema-1 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #7](https://github.com/260110238-hash/proyecto--1b/pull/7) |
 | T07 | docs/problema-1 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #6](https://github.com/260110238-hash/proyecto--1b/pull/6) |
-| T08 | pruebas/problema-1 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #9](https://github.com/260110238-hash/proyecto--1b/pull/9) |
-| T09 | java/problema-2 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #10](https://github.com/260110238-hash/proyecto--1b/pull/10) |
-| T10 | docs/problema-2 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #11](https://github.com/260110238-hash/proyecto--1b/pull/11) |
-| T11 | pruebas/problema-2 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #12](https://github.com/260110238-hash/proyecto--1b/pull/12) |
-| T12 | web/resultados | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #13](https://github.com/260110238-hash/proyecto--1b/pull/13) |
-| T13 | web/estilos | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #14](https://github.com/260110238-hash/proyecto--1b/pull/14) |
-| T14 | docs/presentacion | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #15](https://github.com/260110238-hash/proyecto--1b/pull/15) |
-| T15 | docs/portada-repo | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #16](https://github.com/260110238-hash/proyecto--1b/pull/16) |
-| T16 | revision/final | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #17](https://github.com/260110238-hash/proyecto--1b/pull/17) |
+| T08 | pruebas/problema-1 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #8](https://github.com/260110238-hash/proyecto--1b/pull/9) |
+| T09 | java/problema-2 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #9](https://github.com/260110238-hash/proyecto--1b/pull/10) |
+| T10 | docs/problema-2 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #10](https://github.com/260110238-hash/proyecto--1b/pull/11) |
+| T11 | pruebas/problema-2 | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #11](https://github.com/260110238-hash/proyecto--1b/pull/12) |
+| T12 | web/resultados | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #12](https://github.com/260110238-hash/proyecto--1b/pull/13) |
+| T13 | web/estilos | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #13](https://github.com/260110238-hash/proyecto--1b/pull/14) |
+| T14 | docs/presentacion | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #14](https://github.com/260110238-hash/proyecto--1b/pull/15) |
+| T15 | docs/portada-repo | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #15](https://github.com/260110238-hash/proyecto--1b/pull/16) |
+| T16 | revision/final | Francisco Xavier | 260110238-hash | Pendiente | Integrada | [PR #16](https://github.com/260110238-hash/proyecto--1b/pull/17) |
 
 ## URL del proyecto
 
-- **Página web:** Pendiente de publicación.
+- **Página web:** https://260110238-hash.github.io/proyecto--1b/
 - **Responsable de publicación:** Francisco Xavier Herminio Agreda.
 
 ## Seguimiento
