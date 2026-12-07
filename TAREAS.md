@@ -18,8 +18,8 @@
 | T03 | web/planteamiento | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #3](https://github.com/260110238-hash/proyecto--1b/pull/3) |
 | T04 | web/metodologia | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #4](https://github.com/260110238-hash/proyecto--1b/pull/4) |
 | T05 | web/integrantes | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #5](https://github.com/260110238-hash/proyecto--1b/pull/5) |
-| T06 | java/problema-1 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #7](https://github.com/260110238-hash/proyecto--1b/pull/7) |
-| T07 | docs/problema-1 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #6](https://github.com/260110238-hash/proyecto--1b/pull/6) |
+| T06 | java/problema-1 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #6](https://github.com/260110238-hash/proyecto--1b/pull/6) |
+| T07 | docs/problema-1 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #7](https://github.com/260110238-hash/proyecto--1b/pull/7) |
 | T08 | pruebas/problema-1 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #8](https://github.com/260110238-hash/proyecto--1b/pull/9) |
 | T09 | java/problema-2 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #9](https://github.com/260110238-hash/proyecto--1b/pull/10) |
 | T10 | docs/problema-2 | Francisco Xavier | 260110238-hash | Francisco Xavier | Integrada | [PR #10](https://github.com/260110238-hash/proyecto--1b/pull/11) |
